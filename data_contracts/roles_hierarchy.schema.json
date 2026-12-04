@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "role_id",
+      "role_type",
+      "transactions",
+      "derivatives"
+    ],
+    "properties": {
+      "role_id": {
+        "type": "string"
+      },
+      "role_type": {
+        "type": "string"
+      },
+      "role_kind": {
+        "type": "string"
+      },
+      "transactions": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "composite_links": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "derivatives": {
+        "type": "array",
+        "items": {
+          "type": "object"
+        }
+      }
+    }
+  }
+}

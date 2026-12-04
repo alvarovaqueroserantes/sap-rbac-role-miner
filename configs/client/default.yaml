@@ -1,0 +1,35 @@
+client_name: default
+runtime:
+  algorithms:
+    process_miner: heuristic
+    embedding: sppmi_svd
+    community: bigclam
+    tensor: cp
+    optimizer: moead
+    org_inference: harmonic_label_propagation
+    lattice: iceberg
+    sod_validator: boolean_tensor
+  native_extensions:
+    mode: preferred
+  thresholds:
+    embedding_dim: 128
+    embedding_window: 10
+    embedding_shift_k: 1.0
+    cp_rank: 32
+    org_inference_k_neighbors: 12
+    org_inference_min_similarity: 0.05
+    org_inference_confidence_threshold: 0.85
+    org_inference_relaxed_confidence_threshold: 0.72
+    org_inference_margin_threshold: 0.03
+    iceberg_min_support_abs: 2
+    iceberg_min_support_ratio: 0.01
+    iceberg_exception_support_abs: 1
+    iceberg_exception_min_confidence: 0.8
+    iceberg_safe_over_ratio_cap: 0.10
+    moead_population: 120
+    moead_generations: 120
+    moead_neighbors: 15
+    moead_complexity_weight: 0.35
+    moead_max_gap_roles: 800
+    moead_post_coverage_target: 0.97
+    bigclam_communities: 6

@@ -1,0 +1,9 @@
+pandas>=2.0,<3.0
+numpy>=1.26,<3.0
+scipy>=1.11,<2.0
+pyyaml>=6.0,<7.0
+tqdm>=4.66,<5.0
+networkx>=3.2,<4.0
+python-louvain>=0.16,<1.0
+tensorly>=0.9,<1.0
+Cython>=3.0,<4.0

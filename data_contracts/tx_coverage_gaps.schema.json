@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "tx",
+      "support",
+      "reason",
+      "penalty_components",
+      "community_id",
+      "module",
+      "nsga_rank",
+      "constraint_violation"
+    ],
+    "properties": {
+      "tx": {
+        "type": "string"
+      },
+      "support": {
+        "type": "number"
+      },
+      "reason": {
+        "type": "string"
+      },
+      "penalty_components": {
+        "type": "object"
+      },
+      "community_id": {
+        "type": "string"
+      },
+      "module": {
+        "type": "string"
+      },
+      "nsga_rank": {
+        "type": "number"
+      },
+      "constraint_violation": {
+        "type": "string"
+      }
+    }
+  }
+}
